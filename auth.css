@@ -1,0 +1,28 @@
+.auth{display:grid;grid-template-columns:42% 1fr;min-height:100vh;min-height:100svh}
+.auth-side{position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:49px;background:#444 url(../assets/img/login.jpg) center/cover;color:#fff}
+.auth-side::before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(0,0,0,.5))}
+.auth-side>*{position:relative}
+.auth-side .logo{font-size:23px}
+.auth-side blockquote{max-width:300px;margin-top:51px;font:italic 400 24px/1.5 var(--serif)}
+.auth-side cite{display:block;max-width:250px;margin-top:17px;font-style:normal;font-size:12px;letter-spacing:.09em;line-height:1.5;color:var(--gold)}
+.auth-main{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:32px var(--pad)}
+.auth-form{display:flex;flex-direction:column;gap:18px;width:100%;max-width:440px}
+.auth-form>p.lead{margin-bottom:5px;font-weight:300;font-size:14px;color:var(--muted)}
+.auth-form .field{min-height:54px;padding-inline:16px;font-size:16px}
+.password{position:relative}
+.password .field{padding-right:92px}
+.password button{position:absolute;right:6px;top:50%;transform:translateY(-50%);padding:10px;border:0;background:none;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.consent{display:flex;gap:10px;font-size:12px;line-height:1.5;color:var(--muted)}
+.consent input{flex:none;width:16px;height:16px;margin-top:2px;accent-color:var(--gold-deep)}
+.auth-form .btn-gold{min-height:50px;margin-top:4px;font-weight:600;letter-spacing:.2em}
+.auth-alt{text-align:center;font-size:14px;color:var(--muted)}
+.auth-alt a{margin-left:5px;font-weight:500;color:var(--gold-text)}
+.back{align-self:center;margin-top:8px;font-size:12px;color:var(--muted)}
+.error-msg{font-size:13px;color:var(--red)}
+.error-msg:empty{display:none}
+@media (max-width:720px){
+  .auth{grid-template-columns:1fr;grid-template-rows:auto 1fr}
+  .auth-side{min-height:230px;padding:24px 16px;background-position:center 30%}
+  .auth-side blockquote{margin-top:14px;font-size:19px}
+  .auth-side cite{max-width:none;margin-top:8px}
+}
